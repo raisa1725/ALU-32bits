@@ -1,0 +1,1 @@
+--incr --debug "typical" --relax --mt "2" -L "xil_defaultlib" -L "secureip" --snapshot "tb_subtractor32_behav" "xil_defaultlib.tb_subtractor32" -log "elaborate.log" 

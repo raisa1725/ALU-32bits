@@ -1,0 +1,7 @@
+Running: xsim.dir/tb_incrementer32_behav/xsimk.exe -simmode gui -wdb tb_incrementer32_behav.wdb -simrunnum 0 -socket 59078
+Design successfully loaded
+Design Loading Memory Usage: 28664 KB (Peak: 28664 KB)
+Design Loading CPU Usage: 1858 ms
+Simulation completed
+Simulation Memory Usage: 29548 KB (Peak: 29548 KB)
+Simulation CPU Usage: 1952 ms

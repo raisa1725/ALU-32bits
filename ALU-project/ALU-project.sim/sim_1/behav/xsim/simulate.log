@@ -1,0 +1,3 @@
+Time resolution is 1 ps
+Note: Multiplication test passed!
+Time: 335 ns  Iteration: 1  Process: /tb_multiplication/line__28  File: C:/SCS-vhdl/proiect/ALU-project/ALU-project.srcs/sim_1/new/tb_multiplication.vhd

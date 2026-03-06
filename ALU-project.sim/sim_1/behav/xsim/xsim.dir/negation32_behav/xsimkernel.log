@@ -1,0 +1,7 @@
+Running: xsim.dir/negation32_behav/xsimk.exe -simmode gui -wdb negation32_behav.wdb -simrunnum 0 -socket 58763
+Design successfully loaded
+Design Loading Memory Usage: 29720 KB (Peak: 29720 KB)
+Design Loading CPU Usage: 1812 ms
+Simulation completed
+Simulation Memory Usage: 30552 KB (Peak: 30552 KB)
+Simulation CPU Usage: 1921 ms

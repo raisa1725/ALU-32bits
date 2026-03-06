@@ -1,0 +1,7 @@
+Running: xsim.dir/tb_shift_right_behav/xsimk.exe -simmode gui -wdb tb_shift_right_behav.wdb -simrunnum 0 -socket 56365
+Design successfully loaded
+Design Loading Memory Usage: 29936 KB (Peak: 29936 KB)
+Design Loading CPU Usage: 1343 ms
+Simulation completed
+Simulation Memory Usage: 30888 KB (Peak: 30888 KB)
+Simulation CPU Usage: 1389 ms

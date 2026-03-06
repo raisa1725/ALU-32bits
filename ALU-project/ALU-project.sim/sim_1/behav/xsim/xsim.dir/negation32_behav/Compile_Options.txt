@@ -1,0 +1,1 @@
+--incr --debug "typical" --relax --mt "2" -L "xil_defaultlib" -L "secureip" --snapshot "negation32_behav" "xil_defaultlib.negation32" -log "elaborate.log" 

@@ -1,0 +1,57 @@
+#-----------------------------------------------------------
+# Vivado v2024.2 (64-bit)
+# SW Build 5239630 on Fri Nov 08 22:35:27 MST 2024
+# IP Build 5239520 on Sun Nov 10 16:12:51 MST 2024
+# SharedData Build 5239561 on Fri Nov 08 14:39:27 MST 2024
+# Start of session at: Mon Jan 12 22:46:07 2026
+# Process ID         : 7064
+# Current directory  : C:/SCS-vhdl/proiect/ALU-project/good alu/ALU-project
+# Command line       : vivado.exe -gui_launcher_event rodinguilauncherevent25444 C:\SCS-vhdl\proiect\ALU-project\good alu\ALU-project\ALU-project.xpr
+# Log file           : C:/SCS-vhdl/proiect/ALU-project/good alu/ALU-project/vivado.log
+# Journal file       : C:/SCS-vhdl/proiect/ALU-project/good alu/ALU-project\vivado.jou
+# Running On         : raisa
+# Platform           : Windows Server 2016 or Windows 10
+# Operating System   : 26200
+# Processor Detail   : Intel(R) Core(TM) i5-10310U CPU @ 1.70GHz
+# CPU Frequency      : 2208 MHz
+# CPU Physical cores : 4
+# CPU Logical cores  : 8
+# Host memory        : 16920 MB
+# Swap memory        : 8608 MB
+# Total Virtual      : 25529 MB
+# Available Virtual  : 2290 MB
+#-----------------------------------------------------------
+start_gui
+open_project {C:/SCS-vhdl/proiect/ALU-project/good alu/ALU-project/ALU-project.xpr}
+
+update_compile_order -fileset sources_1
+# Disabling source management mode.  This is to allow the top design properties to be set without GUI intervention.
+set_property source_mgmt_mode None [current_project]
+set_property top tb_and [get_filesets sim_1]
+set_property top_lib xil_defaultlib [get_filesets sim_1]
+# Re-enabling previously disabled source management mode.
+set_property source_mgmt_mode All [current_project]
+update_compile_order -fileset sim_1
+launch_simulation
+source tb_and.tcl
+close_sim
+# Disabling source management mode.  This is to allow the top design properties to be set without GUI intervention.
+set_property source_mgmt_mode None [current_project]
+set_property top tb_adder32 [get_filesets sim_1]
+set_property top_lib xil_defaultlib [get_filesets sim_1]
+# Re-enabling previously disabled source management mode.
+set_property source_mgmt_mode All [current_project]
+update_compile_order -fileset sim_1
+launch_simulation
+source tb_adder32.tcl
+close_sim
+launch_simulation
+source tb_adder32.tcl
+close_sim
+# Disabling source management mode.  This is to allow the top design properties to be set without GUI intervention.
+set_property source_mgmt_mode None [current_project]
+set_property top tb_incrementer32 [get_filesets sim_1]
+set_property top_lib xil_defaultlib [get_filesets sim_1]
+# Re-enabling previously disabled source management mode.
+set_property source_mgmt_mode All [current_project]
+update_compile_order -fileset sim_1

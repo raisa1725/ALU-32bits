@@ -1,0 +1,49 @@
+library IEEE;
+use IEEE.STD_LOGIC_1164.ALL;
+
+entity tb_rotate_left32 is
+end tb_rotate_left32;
+
+architecture Behavioral of tb_rotate_left32 is
+    signal A : STD_LOGIC_VECTOR(31 downto 0);
+    signal R : STD_LOGIC_VECTOR(31 downto 0);
+begin
+
+    -- DUT
+    DUT: entity work.rotate_left32
+        port map (
+            A    => A,
+            R    => R
+        );
+
+    -- Test process
+    process
+    begin
+        -- Test 1: simple pattern
+        A <= x"00000001";
+        wait for 10 ns;
+        -- Expected: 00000002
+        -- Cout = 0
+
+        -- Test 2: MSB wrap
+        A <= x"80000000";
+        wait for 10 ns;
+        -- Expected: 00000001
+        -- Cout = 1
+
+        -- Test 3: alternating bits
+        A <= x"AAAAAAAA";
+        wait for 10 ns;
+        -- Expected: 55555555
+        -- Cout = 1
+
+        -- Test 4: all ones
+        A <= x"FFFFFFFF";
+        wait for 10 ns;
+        -- Expected: FFFFFFFF
+        -- Cout = 1
+
+        wait;
+    end process;
+
+end Behavioral;

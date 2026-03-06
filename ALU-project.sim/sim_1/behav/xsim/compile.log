@@ -1,0 +1,7 @@
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/SCS-vhdl/proiect/ALU-project/ALU-project.srcs/sources_1/new/rotate_left32.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'rotate_left32'
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/SCS-vhdl/proiect/ALU-project/ALU-project.srcs/sim_1/new/tb_rotate_left32.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'tb_rotate_left32'
+ERROR: [VRFC 10-719] formal port/generic <r> is not declared in <rotate_left32> [C:/SCS-vhdl/proiect/ALU-project/ALU-project.srcs/sim_1/new/tb_rotate_left32.vhd:16]
+ERROR: [VRFC 10-9458] unit 'behavioral' is ignored due to previous errors [C:/SCS-vhdl/proiect/ALU-project/ALU-project.srcs/sim_1/new/tb_rotate_left32.vhd:7]
+INFO: [VRFC 10-8704] VHDL file 'C:/SCS-vhdl/proiect/ALU-project/ALU-project.srcs/sim_1/new/tb_rotate_left32.vhd' is ignored due to errors
